@@ -64,7 +64,10 @@
         </entry>
         <entry>
           <string>lastDataFile</string>
-          <file>BINARY\program.hex</file>
+          <file>C:\Users\MSK\Desktop\COLLEGE\Digital\ACE16\BINARY\program.hex</file>
+        </entry>
+        <entry>
+          <string>autoReload</string>
           <boolean>true</boolean>
         </entry>
       </elementAttributes>
