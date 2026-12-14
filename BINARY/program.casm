@@ -1,0 +1,71 @@
+:LOOP
+kbpl
+ovr PARAM1 OUTPUT
+sub 0 32
+ovr PARAM1 OUTPUT
+cmp 0 87
+stp PARAM1
+jmt EQ
+jmp :UP
+ovr PARAM1 OUTPUT
+cmp 0 65
+stp PARAM1
+jmt EQ
+jmp :LEFT
+ovr PARAM1 OUTPUT
+cmp 0 83
+stp PARAM1
+jmt EQ
+jmp :DOWN
+ovr PARAM1 OUTPUT
+cmp 0 68
+stp PARAM1
+jmt EQ
+jmp :RIGHT
+jmt ALWAYS
+jmp :DRAWTHEGUY
+
+:UP
+ovr PARAM1 FREE1
+sub 0 128
+ovr PARAM1 OUTPUT
+mov 0 FREE1
+stp PARAM1
+jmt ALWAYS
+jmp :DRAWTHEGUY
+
+:LEFT
+ovr PARAM1 FREE1
+sub 0 1
+ovr PARAM1 OUTPUT
+mov 0 FREE1
+stp PARAM1
+jmt ALWAYS
+jmp :DRAWTHEGUY
+
+:DOWN
+ovr PARAM1 FREE1
+add 0 128
+ovr PARAM1 OUTPUT
+mov 0 FREE1
+stp PARAM1
+jmt ALWAYS
+jmp :DRAWTHEGUY
+
+:RIGHT
+ovr PARAM1 FREE1
+add 0 1
+ovr PARAM1 OUTPUT
+mov 0 FREE1
+stp PARAM1
+jmt ALWAYS
+jmp :DRAWTHEGUY
+
+:DRAWTHEGUY
+ovr PARAM1 FREE2
+draw 0 0b1111111
+ovr PARAM1 FREE1
+mov 0 FREE2
+draw 0 0b1000011
+stp PARAM1
+jmp :LOOP
