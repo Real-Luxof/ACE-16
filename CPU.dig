@@ -515,7 +515,7 @@
     <visualElement>
       <elementName>Program.dig</elementName>
       <elementAttributes/>
-      <pos x="4020" y="220"/>
+      <pos x="4020" y="240"/>
     </visualElement>
     <visualElement>
       <elementName>Text</elementName>
@@ -525,7 +525,7 @@
           <string>A</string>
         </entry>
       </elementAttributes>
-      <pos x="4080" y="220"/>
+      <pos x="4460" y="220"/>
     </visualElement>
     <visualElement>
       <elementName>Text</elementName>
@@ -535,7 +535,7 @@
           <string>B</string>
         </entry>
       </elementAttributes>
-      <pos x="4080" y="260"/>
+      <pos x="4460" y="260"/>
     </visualElement>
     <visualElement>
       <elementName>Text</elementName>
@@ -545,7 +545,7 @@
           <string>OP</string>
         </entry>
       </elementAttributes>
-      <pos x="4060" y="300"/>
+      <pos x="4240" y="380"/>
     </visualElement>
     <visualElement>
       <elementName>opcode.dig</elementName>
@@ -735,7 +735,7 @@
 &lt;opcode&gt;&lt;B&gt;&lt;A&gt;</string>
         </entry>
       </elementAttributes>
-      <pos x="3840" y="280"/>
+      <pos x="3740" y="280"/>
     </visualElement>
     <visualElement>
       <elementName>16-bit Transistor.dig</elementName>
@@ -3693,12 +3693,12 @@
       <elementName>PullDown</elementName>
       <elementAttributes>
         <entry>
-          <string>Bits</string>
-          <int>16</int>
-        </entry>
-        <entry>
           <string>rotation</string>
           <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>16</int>
         </entry>
       </elementAttributes>
       <pos x="4340" y="180"/>
@@ -5156,6 +5156,10 @@
       <p2 x="7400" y="-2720"/>
     </wire>
     <wire>
+      <p1 x="7500" y="-160"/>
+      <p2 x="7640" y="-160"/>
+    </wire>
+    <wire>
       <p1 x="920" y="160"/>
       <p2 x="940" y="160"/>
     </wire>
@@ -5324,10 +5328,6 @@
       <p2 x="4380" y="-700"/>
     </wire>
     <wire>
-      <p1 x="4340" y="700"/>
-      <p2 x="7500" y="700"/>
-    </wire>
-    <wire>
       <p1 x="7480" y="-2240"/>
       <p2 x="7500" y="-2240"/>
     </wire>
@@ -5468,10 +5468,6 @@
       <p2 x="4300" y="220"/>
     </wire>
     <wire>
-      <p1 x="4000" y="220"/>
-      <p2 x="4020" y="220"/>
-    </wire>
-    <wire>
       <p1 x="4420" y="220"/>
       <p2 x="4440" y="220"/>
     </wire>
@@ -5564,16 +5560,16 @@
       <p2 x="7500" y="-2800"/>
     </wire>
     <wire>
-      <p1 x="4080" y="240"/>
-      <p2 x="4100" y="240"/>
-    </wire>
-    <wire>
       <p1 x="4120" y="240"/>
       <p2 x="4140" y="240"/>
     </wire>
     <wire>
       <p1 x="4320" y="240"/>
       <p2 x="4340" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="4000" y="240"/>
+      <p2 x="4020" y="240"/>
     </wire>
     <wire>
       <p1 x="4440" y="240"/>
@@ -5838,6 +5834,10 @@
     <wire>
       <p1 x="4320" y="280"/>
       <p2 x="4340" y="280"/>
+    </wire>
+    <wire>
+      <p1 x="4080" y="280"/>
+      <p2 x="4100" y="280"/>
     </wire>
     <wire>
       <p1 x="4440" y="280"/>
@@ -6925,7 +6925,7 @@
     </wire>
     <wire>
       <p1 x="480" y="500"/>
-      <p2 x="4800" y="500"/>
+      <p2 x="4760" y="500"/>
     </wire>
     <wire>
       <p1 x="4280" y="-1020"/>
@@ -6970,6 +6970,10 @@
     <wire>
       <p1 x="6660" y="200"/>
       <p2 x="6660" y="280"/>
+    </wire>
+    <wire>
+      <p1 x="4100" y="240"/>
+      <p2 x="4100" y="280"/>
     </wire>
     <wire>
       <p1 x="5640" y="140"/>
@@ -7705,11 +7709,15 @@
     </wire>
     <wire>
       <p1 x="4760" y="280"/>
-      <p2 x="4760" y="1220"/>
+      <p2 x="4760" y="500"/>
     </wire>
     <wire>
       <p1 x="4760" y="2140"/>
       <p2 x="4760" y="2320"/>
+    </wire>
+    <wire>
+      <p1 x="4760" y="500"/>
+      <p2 x="4760" y="1220"/>
     </wire>
     <wire>
       <p1 x="4760" y="1220"/>
@@ -7969,7 +7977,7 @@
     </wire>
     <wire>
       <p1 x="4800" y="240"/>
-      <p2 x="4800" y="500"/>
+      <p2 x="4800" y="1140"/>
     </wire>
     <wire>
       <p1 x="4800" y="1140"/>
@@ -7994,10 +8002,6 @@
     <wire>
       <p1 x="4800" y="2060"/>
       <p2 x="4800" y="2240"/>
-    </wire>
-    <wire>
-      <p1 x="4800" y="500"/>
-      <p2 x="4800" y="1140"/>
     </wire>
     <wire>
       <p1 x="1220" y="-40"/>
@@ -8885,7 +8889,7 @@
     </wire>
     <wire>
       <p1 x="7500" y="-200"/>
-      <p2 x="7500" y="700"/>
+      <p2 x="7500" y="-160"/>
     </wire>
     <wire>
       <p1 x="7500" y="-360"/>
@@ -9313,7 +9317,7 @@
     </wire>
     <wire>
       <p1 x="4000" y="-100"/>
-      <p2 x="4000" y="220"/>
+      <p2 x="4000" y="240"/>
     </wire>
     <wire>
       <p1 x="2980" y="-40"/>
@@ -9537,6 +9541,10 @@
     </wire>
     <wire>
       <p1 x="7640" y="-660"/>
+      <p2 x="7640" y="-160"/>
+    </wire>
+    <wire>
+      <p1 x="7640" y="-160"/>
       <p2 x="7640" y="720"/>
     </wire>
     <wire>
